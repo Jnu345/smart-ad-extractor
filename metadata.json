@@ -1,0 +1,5 @@
+
+{
+  "name": "Smart Ad Extractor",
+  "description": "An AI-powered tool that extracts classified ad details from images and interacts with users to fill in missing information for a perfect sales listing. after analyzing the image, only asks one question at a time until it collects all neccessary data for a perfect sales listing"
+}
